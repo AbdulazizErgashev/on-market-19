@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="https://atlas-content-cdn.pixelsquid.com/stock-images/icon-checkout-shopping-cart-red-e17l6NF-600.jpg"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Admin & Client Panel</title>
+  </head>
+  <body>
+    <!-- ADMIN NAV -->
+    <nav>
+      <div class="nav-container">
+        <button class="admin-btn">Admin</button>
+        <h1>Admin Dashboard</h1>
+        <button class="client-btn">Client</button>
+      </div>
+    </nav>
+
+    <!-- ADMIN SECTION -->
+    <section>
+      <div class="admin-container">
+        <h1>Admin Page</h1>
+        <p>
+          Welcome to the admin page. You can add new products to client side
+          from these Form.
+        </p>
+
+        <form action="#" class="form">
+          <div>
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" required />
+          </div>
+
+          <div>
+            <label for="description">Description</label>
+            <input type="text" id="description" name="description" required />
+          </div>
+
+          <div>
+            <label for="category">Category</label>
+            <input type="text" id="category" name="category" required />
+          </div>
+
+          <div>
+            <label for="stock">Stock</label>
+            <input type="number" id="stock" name="stock" required />
+          </div>
+
+          <div>
+            <label for="price">Price</label>
+            <input type="number" id="price" name="price" required />
+          </div>
+
+          <div>
+            <label for="discount">Discount</label>
+            <input type="number" id="discount" name="discount" required />
+          </div>
+
+          <div>
+            <label for="image">Image URL</label>
+            <input type="file" id="image" name="image" required />
+          </div>
+
+          <div>
+            <button type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CLIENT SECTION -->
+    <div class="overlay" id="overlay"></div>
+
+    <nav class="navbar">
+      <div class="container">
+        <h1 class="logo">on-Market</h1>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#">Bosh sahifa</a></li>
+          <li><a href="#">Biz haqimizda</a></li>
+          <li><a href="#">Mahsulotlar</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Aloqa</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+          <button>Kirish</button>
+          <button>Sevimli</button>
+          <button>Savatcha</button>
+        </div>
+
+        <div class="menu-toggle" id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <section class="products-section">
+      <div class="container products" id="products"></div>
+    </section>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <aside class="cart-modal" id="cart-modal" aria-hidden="true">
+      <div class="cart-content">
+        <button class="cart-close" id="cart-close" aria-label="Close cart">
+          <i class="fa fa-times"></i>
+        </button>
+
+        <h3>Savatcha <span id="cart-count">0</span></h3>
+
+        <div class="cart-items" id="cart-items">
+          <!-- Cartga qoshilgan mahsulotlar shu yerga render boladi. Css dan faqat 3 tagacha mahsulot chiqishiga limit qoyiladi va qolganlari scroll holatiga o'tadi -->
+        </div>
+
+        <div class="cart-footer">
+          <div class="cart-total">Umumiy: $<span id="cart-total">0</span></div>
+          <div class="cart-actions">
+            <button id="clear-cart" class="clear-cart">Tozalash</button>
+            <button id="checkout-btn" class="checkout-btn">To'lov</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </body>
+
+  <script src="script.js"></script>
+</html>
